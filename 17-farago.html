@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faragó Gábor – Burkoló Szeged</title>
+<meta name="description" content="Faragó Gábor burkoló Szegeden. Dóm téri referenciával — csempe, padló, járólap. Minőségi munka, precíz kivitelezés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+  :root{--main:#059669;--main-dark:#065f46;--main-light:#d1fae5;--accent:#f59e0b;--accent-dark:#b45309;--bg:#f0fdf4;--ink:#2b2b2b;--muted:#6b6b6b;--radius:22px;--shadow:0 10px 30px rgba(43,43,43,0.08)}
+  *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:"Nunito Sans","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}h1,h2,h3{font-family:"Poppins","Segoe UI",sans-serif;line-height:1.2}.container{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{background:linear-gradient(160deg,var(--main) 0%,var(--main-dark) 100%);color:#fff;padding:72px 0 64px;position:relative;overflow:hidden}header::before{content:"🏛️";position:absolute;font-size:120px;opacity:0.07;top:30px;left:-20px}
+  .nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:64px}.nav .brand{font-family:"Poppins",sans-serif;font-weight:800;font-size:1.35rem}.nav-links{display:flex;gap:28px;list-style:none}.nav-links a{color:#a7f3d0;text-decoration:none;font-weight:600;font-size:0.95rem}.nav-links a:hover{color:#fff}
+  .hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:48px;align-items:center}.hero h1{font-size:2.7rem;font-weight:800;margin-bottom:18px}.hero h1 em{font-style:normal;color:#d1fae5}.hero p{font-size:1.15rem;color:#a7f3d0;max-width:480px;margin-bottom:32px}.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:15px 30px;border-radius:999px;font-family:"Poppins",sans-serif;font-weight:700;font-size:0.95rem;text-decoration:none;transition:transform .15s}.btn:hover{transform:translateY(-2px)}.btn-accent{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(245,158,11,0.4)}.btn-accent:hover{background:var(--accent-dark)}.btn-ghost{border:2px solid rgba(255,255,255,0.5);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,0.12)}
+  .hero-photo{background:linear-gradient(150deg,#a7f3d0,#6ee7b7);border-radius:28px;padding:28px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,0.25)}.hero-photo .tool{font-size:120px;line-height:1}.hero-photo .tag{position:absolute;top:18px;left:18px;background:var(--main);color:#fff;font-size:0.75rem;font-weight:700;padding:7px 14px;border-radius:999px}.hero-photo .cap{margin-top:14px;font-weight:700;color:var(--main-dark)}
+  section{padding:72px 0}.section-title{text-align:center;margin-bottom:48px}.section-title .kicker{display:inline-block;background:var(--main-light);color:var(--main-dark);font-weight:700;font-size:0.8rem;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:14px}.section-title h2{font-size:2.1rem;font-weight:800;color:var(--main-dark)}.section-title p{color:var(--muted);max-width:560px;margin:12px auto 0}
+  #szolgaltatasok{background:#fff}.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.service{background:var(--bg);border:1px solid #a7f3d0;border-radius:var(--radius);padding:28px 24px;display:flex;flex-direction:column;gap:8px;transition:transform .15s}.service:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.service .icon{font-size:2rem}.service h3{font-size:1.15rem;font-weight:700}.service .desc{color:var(--muted);font-size:0.92rem;flex:1}
+  #rolunk{background:var(--bg)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-grid p{color:var(--muted);margin-bottom:16px}.about-grid strong{color:var(--ink)}.about-card{background:#fff;border:1px solid #a7f3d0;border-radius:var(--radius);padding:32px;box-shadow:var(--shadow)}.about-card h3{font-size:1.3rem;color:var(--main-dark);margin-bottom:16px}.about-card ul{list-style:none}.about-card li{padding:8px 0;border-bottom:1px solid #a7f3d0;color:var(--muted);font-size:0.92rem}.about-card li:last-child{border:none}.about-card li::before{content:"✓ ";color:var(--main);font-weight:700}
+  #kapcsolat{background:#fff}.contact-card{background:linear-gradient(135deg,var(--main-light),#fff);border:2px solid #a7f3d0;border-radius:var(--radius);padding:48px;text-align:center}.contact-card h2{font-size:2rem;color:var(--main-dark);margin-bottom:8px}.contact-card p{color:var(--muted);margin-bottom:28px}.contact-items{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin-bottom:28px}.contact-item{text-align:center}.contact-item .ci-icon{font-size:1.5rem;margin-bottom:6px}.contact-item a{color:var(--ink);text-decoration:none;font-weight:600;font-size:1rem}.contact-item a:hover{color:var(--main)}.contact-item .ci-label{color:var(--muted);font-size:0.8rem}
+  footer{padding:32px 0;text-align:center;color:var(--muted);font-size:0.82rem;border-top:1px solid #a7f3d0}
+  @media(max-width:768px){.hero-grid{grid-template-columns:1fr}.services-grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.nav-links{display:none}.hero h1{font-size:2rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav class="nav"><div class="brand"><span>🏛️</span> Faragó Gábor</div><ul class="nav-links"><li><a href="#szolgaltatasok">Szolgáltatások</a></li><li><a href="#rolunk">Rólunk</a></li><li><a href="#kapcsolat">Kapcsolat</a></li></ul></nav>
+    <div class="hero-grid">
+      <div class="hero"><h1>Faragó Gábor<br><em>Burkoló Szeged</em></h1><p>Dóm téri referenciával — csempe, padló, járólap. Minőségi burkolás, precíz kivitelezés.</p><div class="hero-btns"><a href="tel:+36203498963" class="btn btn-accent">📞 Hívj most</a><a href="#szolgaltatasok" class="btn btn-ghost">Szolgáltatások</a></div></div>
+      <div class="hero-photo" style="position:relative"><div class="tag">DÓM TÉRI REFERENCIA</div><div class="tool">🏛️</div><div class="cap">Minőségi burkolás</div></div>
+    </div>
+  </div>
+</header>
+<section id="szolgaltatasok"><div class="container"><div class="section-title"><div class="kicker">SZOLGÁLTATÁSOK</div><h2>Mit tudok nyújtani?</h2></div><div class="services-grid">
+  <div class="service"><div class="icon">🚿</div><h3>Fürdőszoba burkolás</h3><p class="desc">Csempe, padlólap, zuhanykabin — teljes fürdőszoba burkolás.</p></div>
+  <div class="service"><div class="icon">🏛️</div><h3>Díszburkolás</h3><p class="desc">Díszcsempe, mozaik, egyedi minták — művészi szintű munka.</p></div>
+  <div class="service"><div class="icon">🏠</div><h3>Lakás burkolás</h3><p class="desc">Nappali, konyha, előszoba — minden helyiségbe.</p></div>
+</div></div></section>
+<section id="rolunk"><div class="container"><div class="about-grid">
+  <div><div class="section-title" style="text-align:left"><div class="kicker">RÓLUNK</div><h2>Faragó Gábor</h2></div><p><strong>Szeged belvárosában</strong> is dolgoztam már — a Dóm téri referenciám a legjobb bizonyíték a minőségre.</p><p>Minden munkámra <strong>garanciát vállalok</strong>, és a tiszta, precíz munkavégzés alapvető nálam.</p></div>
+  <div class="about-card"><h3>Miért válassz?</h3><ul><li>Dóm téri referencia</li><li>Garancia minden munkára</li><li>Ingyenes felmérés</li><li>Szeged belvárosában is</li><li>Minőségi anyagok</li></ul></div>
+</div></div></section>
+<section id="kapcsolat"><div class="container"><div class="contact-card"><h2>Keress meg!</h2><p>Kérdésed van? Hívj fel, vagy írj üzenetet.</p><div class="contact-items">
+  <div class="contact-item"><div class="ci-icon">📞</div><a href="tel:+36203498963">+36 20 349 8963</a><div class="ci-label">Telefon</div></div>
+  <div class="contact-item"><div class="ci-icon">✉️</div><a href="mailto:faragog9@gmail.com">faragog9@gmail.com</a><div class="ci-label">E-mail</div></div>
+</div><a href="tel:+36203498963" class="btn btn-accent">📞 Ajánlatot kérek</a></div></div></section>
+<footer><div class="container">© 2026 Faragó Gábor – Burkoló · Szeged</div></footer>
+</body>
+</html>

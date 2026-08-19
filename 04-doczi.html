@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dóczi Gábor – Klímaszerelő Szeged | 125+ megbízás, 70+ vélemény</title>
+<meta name="description" content="Dóczi Gábor klímaszerelő Szegeden és 50 km-es körzetben. Klíma telepítés, javítás, karbantartás — 125+ megbízással és 70+ ügyfélvéleménnyel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --main: #145d7a; --main-dark: #0e4a62; --main-light: #e3f2f9;
+    --accent: #f59e0b; --accent-dark: #b45309;
+    --bg: #f8fbfd; --ink: #2b2b2b; --muted: #6b6b6b;
+    --radius: 22px; --shadow: 0 10px 30px rgba(43,43,43,0.08);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Nunito Sans","Segoe UI",system-ui,sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+  h1,h2,h3 { font-family: "Poppins","Segoe UI",sans-serif; line-height: 1.2; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { background: linear-gradient(160deg, var(--main) 0%, var(--main-dark) 100%); color: #fff; padding: 72px 0 64px; position: relative; overflow: hidden; }
+  header::before, header::after { content: "🌡️"; position: absolute; font-size: 120px; opacity: 0.07; transform: rotate(-20deg); }
+  header::before { top: 30px; left: -20px; } header::after { bottom: -20px; right: -10px; transform: rotate(150deg); }
+  .nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 64px; }
+  .nav .brand { font-family: "Poppins",sans-serif; font-weight: 800; font-size: 1.35rem; display: flex; align-items: center; gap: 10px; }
+  .nav .brand span { font-size: 1.6rem; }
+  .nav-links { display: flex; gap: 28px; list-style: none; }
+  .nav-links a { color: #d3e7f2; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+  .nav-links a:hover { color: #fff; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
+  .hero h1 { font-size: 2.7rem; font-weight: 800; margin-bottom: 18px; }
+  .hero h1 em { font-style: normal; color: #ffdc9c; }
+  .hero p { font-size: 1.15rem; color: #d3e7f2; max-width: 480px; margin-bottom: 32px; }
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 15px 30px; border-radius: 999px; font-family: "Poppins",sans-serif; font-weight: 700; font-size: 0.95rem; text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-accent { background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(245,158,11,0.4); }
+  .btn-accent:hover { background: var(--accent-dark); }
+  .btn-ghost { border: 2px solid rgba(255,255,255,0.5); color: #fff; }
+  .btn-ghost:hover { background: rgba(255,255,255,0.12); }
+  .hero-photo { background: linear-gradient(150deg, #cfe9f5, #b3dcee); border-radius: 28px; padding: 28px; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,0.25); position: relative; }
+  .hero-photo .tool { font-size: 120px; line-height: 1; filter: drop-shadow(0 8px 14px rgba(0,0,0,0.2)); }
+  .hero-photo .tag { position: absolute; top: 18px; left: 18px; background: var(--main); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 7px 14px; border-radius: 999px; letter-spacing: 0.5px; }
+  .hero-photo .cap { margin-top: 14px; font-weight: 700; color: var(--main-dark); }
+  section { padding: 72px 0; }
+  .section-title { text-align: center; margin-bottom: 48px; }
+  .section-title .kicker { display: inline-block; background: var(--main-light); color: var(--main-dark); font-weight: 700; font-size: 0.8rem; letter-spacing: 1.5px; text-transform: uppercase; padding: 7px 16px; border-radius: 999px; margin-bottom: 14px; }
+  .section-title h2 { font-size: 2.1rem; font-weight: 800; color: var(--main-dark); }
+  .section-title p { color: var(--muted); max-width: 560px; margin: 12px auto 0; }
+  #szolgaltatasok { background: #fff; }
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .service { background: var(--bg); border: 1px solid #d9e9f2; border-radius: var(--radius); padding: 28px 24px; display: flex; flex-direction: column; gap: 8px; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .service:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .service .icon { font-size: 2rem; }
+  .service h3 { font-size: 1.15rem; font-weight: 700; }
+  .service .desc { color: var(--muted); font-size: 0.92rem; flex: 1; }
+  .service .price { font-family: "Poppins",sans-serif; font-weight: 800; color: var(--accent-dark); font-size: 1.05rem; }
+  .note { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 28px; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .about-grid h2 { font-size: 1.9rem; font-weight: 800; color: var(--main-dark); margin-bottom: 16px; }
+  .about-grid p { color: var(--muted); margin-bottom: 14px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .stat { background: var(--main-light); border-radius: 18px; padding: 22px 12px; text-align: center; }
+  .stat .num { font-family: "Poppins",sans-serif; font-weight: 800; font-size: 1.5rem; color: var(--main-dark); }
+  .stat .lbl { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+  #kapcsolat { background: #fff; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: stretch; }
+  .contact-info h2 { font-size: 1.9rem; font-weight: 800; color: var(--main-dark); margin-bottom: 8px; }
+  .contact-info > p { color: var(--muted); margin-bottom: 26px; }
+  .c-row { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
+  .c-row .ic { background: var(--main-light); border-radius: 14px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+  .c-row .t { font-weight: 700; }
+  .c-row .s { color: var(--muted); font-size: 0.95rem; }
+  .cta-box { background: linear-gradient(150deg, var(--main), var(--main-dark)); border-radius: var(--radius); color: #fff; padding: 34px 30px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+  .cta-box h3 { font-size: 1.4rem; }
+  .cta-box p { color: #d3e7f2; font-size: 0.95rem; }
+  .cta-box .btn { align-self: flex-start; margin-top: 10px; }
+  .map-wrap { margin-top: 40px; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+  .map-wrap iframe { display: block; width: 100%; height: 300px; border: 0; }
+  footer { background: var(--main-dark); color: #d3e7f2; text-align: center; padding: 28px 0; font-size: 0.9rem; }
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  @media (max-width: 860px) {
+    .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .hero h1 { font-size: 2.1rem; }
+    .nav-links { display: none; }
+    section { padding: 56px 0; }
+  }
+  @media (max-width: 520px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav class="nav">
+      <div class="brand"><span>🌡️</span> Dóczi Gábor</div>
+      <ul class="nav-links">
+        <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
+        <li><a href="#rolunk">Rólunk</a></li>
+        <li><a href="#kapcsolat">Kapcsolat</a></li>
+      </ul>
+    </nav>
+    <div class="hero-grid">
+      <div class="hero">
+        <h1>Klímaszerelés <em>Szegeden és 50 km-es körzetben</em></h1>
+        <p>Klíma telepítés, javítás és karbantartás — 125+ elvégzett megbízással és 70+ ügyfélvéleménnyel.</p>
+        <div class="hero-btns">
+          <a class="btn btn-accent" href="#kapcsolat">📞 Egyeztetés</a>
+          <a class="btn btn-ghost" href="#szolgaltatasok">Szolgáltatások</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <span class="tag">📍 Szeged + 50 km</span>
+        <div class="tool">🌡️</div>
+        <div class="cap">125+ megbízás · 70+ vélemény</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="szolgaltatasok">
+  <div class="container">
+    <div class="section-title reveal">
+      <span class="kicker">Szolgáltatások</span>
+      <h2>Amiben segíteni tudok</h2>
+      <p>Klímatechnika — a telepítéstől a javításig, megbízható ügyfélvisszajelzésekkel.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service reveal">
+        <div class="icon">🧊</div>
+        <h3>Klímaszerelés</h3>
+        <p class="desc">Klímaberendezések telepítése és beüzemelése lakásokba, házakba, irodákba.</p>
+        <div class="price">Ár egyeztetés alapján</div>
+      </div>
+      <div class="service reveal">
+        <div class="icon">🛠️</div>
+        <h3>Klíma javítás</h3>
+        <p class="desc">Meghibásodott klímák javítása — gyors diagnózis, precíz megoldás.</p>
+        <div class="price">Ár egyeztetés alapján</div>
+      </div>
+      <div class="service reveal">
+        <div class="icon">🧽</div>
+        <h3>Karbantartás, tisztítás</h3>
+        <p class="desc">Karbantartás, tisztítás és gázfeltöltés — hogy a klíma megbízhatóan működjön.</p>
+        <div class="price">Ár egyeztetés alapján</div>
+      </div>
+      <div class="service reveal">
+        <div class="icon">🏢</div>
+        <h3>Lakossági és irodai</h3>
+        <p class="desc">Lakások, családi házak és irodák klímarendszerei egyaránt.</p>
+        <div class="price">Ár egyeztetés alapján</div>
+      </div>
+      <div class="service reveal">
+        <div class="icon">📐</div>
+        <h3>Helyszíni felmérés</h3>
+        <p class="desc">Helyszíni felmérés és pontos árajánlat a munkához.</p>
+        <div class="price">Megbízható árajánlat</div>
+      </div>
+      <div class="service reveal">
+        <div class="icon">📞</div>
+        <h3>Rugalmas időpont</h3>
+        <p class="desc">Gyors reagálás és megbízható időpontok — az ügyfeleimre mindig számíthatnak.</p>
+        <div class="price">Gyors ügyintézés</div>
+      </div>
+    </div>
+    <p class="note reveal">💡 Az árak a készüléktől és a munkától függenek — kérj árajánlatot!</p>
+  </div>
+</section>
+
+<section id="rolunk">
+  <div class="container">
+    <div class="about-grid reveal">
+      <div>
+        <h2>Rólunk</h2>
+        <p>Klímaszereléssel foglalkozom Szegeden és 50 km-es körzetében — több mint 125 elvégzett megbízással és 70+ ügyfélvéleménnyel a hátam mögött.</p>
+        <p>Az ügyfeleim visszajelzései alapján dolgozom: gyors, precíz munka, korrekt árak — hogy a klímád nyáron hűtsön, és sokáig megbízhatóan működjön.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">125+</div><div class="lbl">elvégzett megbízás</div></div>
+        <div class="stat"><div class="num">70+</div><div class="lbl">ügyfélvélemény</div></div>
+        <div class="stat"><div class="num">50 km</div><div class="lbl">kiszállási körzet</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kapcsolat">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h2>Kapcsolat</h2>
+        <p>Egyeztessük az időpontot — szívesen segítek!</p>
+        <div class="c-row">
+          <div class="ic">📞</div>
+          <div><div class="t">Telefon</div><div class="s"><a href="tel:+36300000000" style="color:inherit;text-decoration:none">+36 30 000 0000</a></div></div>
+        </div>
+        <div class="c-row">
+          <div class="ic">📍</div>
+          <div><div class="t">Kiszállás</div><div class="s">Szeged és 50 km-es körzete</div></div>
+        </div>
+        <div class="c-row">
+          <div class="ic">🕐</div>
+          <div><div class="t">Időpont</div><div class="s">Egyeztetés telefonon</div></div>
+        </div>
+        <div class="cta-box reveal">
+          <h3>Kell egy megbízható klímaszerelő? 🌡️</h3>
+          <p>Hívj — pontos árajánlatot kapsz, és a munka gyorsan elkészül.</p>
+          <a class="btn btn-accent" href="tel:+36300000000">📞 Hívj most</a>
+        </div>
+      </div>
+    </div>
+    <div class="map-wrap reveal">
+      <iframe src="https://www.google.com/maps?q=Szeged&output=embed" loading="lazy" title="Dóczi Gábor — Szeged és 50 km-es körzet"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">🌡️ © 2026 Dóczi Gábor E.V. — klímaszerelő · Szeged</div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("visible"); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+</script>
+</body>
+</html>

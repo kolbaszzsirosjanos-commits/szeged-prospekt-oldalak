@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Szabó János – Asztalos Szeged | 40 év tapasztalat</title>
+<meta name="description" content="Szabó János asztalos Szegeden. 40 év tapasztalat, egyedi bútorok, beépített szekrények, tolóajtós megoldások. Hívjon bizalommal!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf8f5;
+    --card: #ffffff;
+    --line: #e8e2da;
+    --wood: #8b5e3c;
+    --wood-d: #6d4a2e;
+    --wood-l: #c49a6c;
+    --text: #2c2418;
+    --muted: #7a7062;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Inter", system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+  h1, h2, h3 { font-family: "Playfair Display", serif; line-height: 1.15; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; }
+  .brand { font-family: "Playfair Display", serif; font-weight: 800; font-size: 1.4rem; color: var(--wood); }
+  .nav-links { display: flex; gap: 26px; list-style: none; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--wood); }
+
+  .hero { padding: 60px 0 80px; text-align: center; }
+  .hero .tag { display: inline-block; background: var(--wood); color: #fff; border-radius: 999px; padding: 6px 18px; font-size: 0.78rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 24px; }
+  .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+  .hero h1 span { color: var(--wood); }
+  .hero p { color: var(--muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto 36px; }
+  .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 16px 32px; border-radius: 10px; font-family: "Inter", sans-serif; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; }
+  .btn-wood { background: var(--wood); color: #fff; }
+  .btn-wood:hover { background: var(--wood-d); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(139, 94, 60, 0.3); }
+  .btn-outline { border: 1px solid var(--line); color: var(--text); }
+  .btn-outline:hover { border-color: var(--wood); color: var(--wood); }
+
+  section { padding: 64px 0; }
+  .section-title { font-size: 2rem; margin-bottom: 12px; }
+  .section-title span { color: var(--wood); }
+  .section-sub { color: var(--muted); font-size: 1rem; margin-bottom: 40px; max-width: 500px; }
+
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 48px 0; }
+  .stat { text-align: center; padding: 32px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .stat .num { font-family: "Playfair Display", serif; font-size: 2.4rem; color: var(--wood); margin-bottom: 6px; }
+  .stat .label { color: var(--muted); font-size: 0.88rem; }
+
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .svc { padding: 28px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; transition: border-color 0.2s; }
+  .svc:hover { border-color: var(--wood-l); }
+  .svc .icon { font-size: 1.8rem; margin-bottom: 12px; }
+  .svc h3 { font-size: 1.15rem; margin-bottom: 8px; }
+  .svc p { color: var(--muted); font-size: 0.9rem; }
+
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .about-text p { color: var(--muted); margin-bottom: 16px; font-size: 1rem; }
+  .about-text strong { color: var(--text); }
+  .about-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 36px; }
+  .about-card .highlight { font-family: "Playfair Display", serif; font-size: 1.6rem; color: var(--wood); margin-bottom: 16px; }
+  .about-card ul { list-style: none; }
+  .about-card li { padding: 8px 0; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
+  .about-card li:last-child { border: none; }
+  .about-card li::before { content: "✓ "; color: var(--wood); font-weight: 700; }
+
+  .contact-box { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 48px; text-align: center; }
+  .contact-box h2 { font-size: 2rem; margin-bottom: 8px; }
+  .contact-box h2 span { color: var(--wood); }
+  .contact-box p { color: var(--muted); margin-bottom: 28px; }
+  .contact-items { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-bottom: 28px; }
+  .contact-item { text-align: center; }
+  .contact-item .ci-icon { font-size: 1.5rem; margin-bottom: 6px; }
+  .contact-item a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 1rem; }
+  .contact-item a:hover { color: var(--wood); }
+  .contact-item .ci-label { color: var(--muted); font-size: 0.8rem; }
+
+  footer { padding: 32px 0; text-align: center; color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--line); }
+
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    .stats { grid-template-columns: 1fr; }
+    .about { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <nav>
+    <div class="brand">Szabó János</div>
+    <ul class="nav-links">
+      <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
+      <li><a href="#rolunk">Rólunk</a></li>
+      <li><a href="#kapcsolat">Kapcsolat</a></li>
+    </ul>
+  </nav>
+</div>
+
+<section class="hero">
+  <div class="container">
+    <div class="tag">🪑 40 év tapasztalat</div>
+    <h1>Szabó János<br><span>Asztalos Mester</span></h1>
+    <p>40 év szakmai tapasztalattal és több mint 30 éve saját vállalkozásban készítek egyedi bútorokat Szegeden.</p>
+    <div class="hero-btns">
+      <a href="tel:+36300000000" class="btn btn-wood">📞 Hívj most</a>
+      <a href="#szolgaltatasok" class="btn btn-outline">Szolgáltatások</a>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="stats">
+    <div class="stat"><div class="num">40+</div><div class="label">Év tapasztalat</div></div>
+    <div class="stat"><div class="num">30+</div><div class="label">Év saját vállalkozásban</div></div>
+    <div class="stat"><div class="num">Szeged</div><div class="label">Helyi szakember</div></div>
+  </div>
+</div>
+
+<section id="szolgaltatasok">
+  <div class="container">
+    <div class="section-title">Szolgáltatás<span>aink</span></div>
+    <p class="section-sub">Egyedi bútorok tervezése és kivitelezése — a beépített szekrénytől a tolóajtós megoldásig.</p>
+    <div class="services">
+      <div class="svc"><div class="icon">🚪</div><h3>Beépített szekrények</h3><p>Tolóajtós és nyílóajtós beépített szekrények — egyedi méretben, minden helyiségbe.</p></div>
+      <div class="svc"><div class="icon">🪟</div><h3>Tolóajtós megoldások</h3><p>Gardrób, előszoba, fürdőszoba — tolóajtós rendszerek, precíz kivitelezés.</p></div>
+      <div class="svc"><div class="icon">🪑</div><h3>Konyhabútor</h3><p>Egyedi konyhabútor, amely a te igényeidre szabott — 40 év tapasztalattal a hátunk mögött.</p></div>
+      <div class="svc"><div class="icon">🗄️</div><h3>Nappali bútorok</h3><p>Könyvespolc, TV-szekrény, komód — minden bútor egyedi tervezésű.</p></div>
+      <div class="svc"><div class="icon">🏠</div><h3>Üvegezett szekrények</h3><p>Üveges frontú szekrények, vitrinek — elegáns megjelenés, masszív kivitelezés.</p></div>
+      <div class="svc"><div class="icon">🔧</div><h3>Bútorjavítás</h3><p>Meglévő bútorok felújítása, átalakítása — adjunk új életet a régi kedvenceknek.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="rolunk" style="background: var(--card);">
+  <div class="container">
+    <div class="about">
+      <div class="about-text">
+        <div class="section-title">Ró<span>lunk</span></div>
+        <p><strong>40 éve vagyok a szakmában</strong> és több mint 30 éve saját vállalkozásban készítek egyedi bútorokat. Ez nem csak munka — ez az életem.</p>
+        <p>Szakterületem a <strong>beépített bútorok, tolóajtós szekrények és egyedi megoldások</strong> — de szívesen veszek bármilyen kihívást, ami fával kapcsolatos.</p>
+        <p>40 év alatt megtanultam, hogy a jó bútor nem csak szép — <strong>tartósnak is kell lennie</strong>. Ezért csak minőségi anyagokkal dolgozom, és minden munkámat garanciával vállalom.</p>
+      </div>
+      <div class="about-card">
+        <div class="highlight">40 év garancia a minőségre</div>
+        <ul>
+          <li>40 év szakmai tapasztalat</li>
+          <li>30+ év saját vállalkozás</li>
+          <li>Egyedi tervezés és kivitelezés</li>
+          <li>Minőségi anyagok, tartós munka</li>
+          <li>Szeged és környéke</li>
+          <li>Ingyenes felmérés és árajánlat</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kapcsolat">
+  <div class="container">
+    <div class="contact-box">
+      <h2>Keress <span>meg bennünket!</span></h2>
+      <p>Kérdésed van, vagy ajánlatot szeretnél? Hívj fel, vagy írj üzenetet — szívesen segítünk.</p>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="ci-icon">📞</div>
+          <a href="tel:+36300000000">+36 30 000 0000</a>
+          <div class="ci-label">Telefon</div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📍</div>
+          <a href="https://maps.google.com/?q=Szeged">Szeged és környéke</a>
+          <div class="ci-label">Kiszállás</div>
+        </div>
+      </div>
+      <a href="tel:+36300000000" class="btn btn-wood">📞 Ajánlatot kérek</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© 2026 Szabó János Asztalos · Szeged</div>
+</footer>
+
+</body>
+</html>
